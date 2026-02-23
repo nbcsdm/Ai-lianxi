@@ -3,7 +3,7 @@ version: '3.8'
 services:
   # ========== MySQL 数据库 ==========
   mysql:
-    image: mysql:8.0
+    image: crpi-cw3ce781z0lkx3jp.cn-hangzhou.personal.cr.aliyuncs.com/nx-yyds/mysql:8.0
     container_name: aiqa-mysql
     restart: always
     environment:
@@ -23,7 +23,7 @@ services:
 
   # ========== Redis 缓存 ==========
   redis:
-    image: redis:7-alpine
+    image: crpi-cw3ce781z0lkx3jp.cn-hangzhou.personal.cr.aliyuncs.com/nx-yyds/redis:7
     container_name: aiqa-redis
     restart: always
     ports:
@@ -36,7 +36,7 @@ services:
 
   # ========== Ollama 大模型服务 ==========
   ollama:
-    image: ollama/ollama
+    image: crpi-cw3ce781z0lkx3jp.cn-hangzhou.personal.cr.aliyuncs.com/nx-yyds/ollama:latest
     container_name: aiqa-ollama
     restart: always
     ports:
